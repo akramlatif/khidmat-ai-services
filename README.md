@@ -45,5 +45,5 @@ Khidmat uses a multi-agent orchestration pipeline to assist users:
 
 ## 🛠️ Tech Stack
 - **Framework:** React Native / Expo Router
-- **Animations:** React Native Reanimated
-- **Language:** TypeScript
+- **Animations:** React Native Reanimated 
+- **Language:** Typescript 
